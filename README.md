@@ -1,5 +1,8 @@
 # Self-hosted Obico on a LAN: surviving an IP change
 
+> **Legacy.** This repository is no longer maintained and is kept for reference. For the current setup see
+> [obico-spaghetti-pi](https://github.com/fedor655/obico-spaghetti-pi).
+
 Fixes for a **self-hosted [Obico](https://www.obico.io/) server** running on a Raspberry Pi
 on a home LAN, where the Pi gets its address from DHCP.
 
