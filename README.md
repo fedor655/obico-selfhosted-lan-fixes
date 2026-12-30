@@ -1,5 +1,7 @@
 # Self-hosted Obico on a LAN: surviving an IP change
 
+> К сожалению, этого описания пока нет на русском. Его можно перевести самостоятельно, например встроенным переводчиком браузера.
+
 > **Legacy.** This repository is no longer maintained and is kept for reference. For the current setup see
 > [obico-spaghetti-pi](https://github.com/fedor655/obico-spaghetti-pi).
 
